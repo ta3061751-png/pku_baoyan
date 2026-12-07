@@ -1,0 +1,2349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>燕园保研信息索引 · 2023–2026 高价值干货库</title>
+  <meta name="description" content="覆盖经管金融、计算机/工科、人文社科、跨保热门与公共政策 5 大方向，精选 100 条 2023–2026 年脱敏保研干货摘要与原帖洞号索引。" />
+  <meta property="og:title" content="燕园保研信息索引 · 2023–2026 高价值干货库" />
+  <meta property="og:description" content="100 条实采脱敏保研干货，支持多维筛选、可视化分布与洞号一键复制。" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --pku: #8C1515;
+      --pku-dark: #6E0F0F;
+      --pku-soft: #FDF2F2;
+      --bg: #F7F6F2;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --radius: 16px;
+      --shadow: 0 2px 10px -4px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 12px 24px -10px rgba(15, 23, 42, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, select { font-family: inherit; }
+    button { cursor: pointer; }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .container {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--pku);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(140, 21, 21, 0.25);
+    }
+    .brand-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink-2);
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: #F8FAFC; border-color: #CBD5E1; }
+    .btn-primary {
+      background: var(--pku);
+      border-color: var(--pku);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--pku-dark); border-color: var(--pku-dark); }
+    .btn-bm-active {
+      background: var(--pku-soft);
+      border-color: #FDA4AF;
+      color: var(--pku);
+    }
+    .count-chip {
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #F1F5F9;
+      color: #475569;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    /* Main Layout */
+    main {
+      flex: 1;
+      padding: 20px 0 32px;
+    }
+    .stack > * + * { margin-top: 20px; }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .kpi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); font-weight: 500; }
+    .kpi-val-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .kpi-num { font-size: 28px; font-weight: 700; line-height: 1.1; }
+    .kpi-num.red { color: var(--pku); }
+    .kpi-num.amber { color: #D97706; }
+    .kpi-num.green { color: #047857; }
+    .kpi-sub { font-size: 12px; color: #94A3B8; }
+    .kpi-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .kpi-pill.red { background: #FFF1F2; color: #BE123C; }
+    .kpi-pill.amber { background: #FFFBEB; color: #B45309; }
+    .kpi-foot {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Charts Grid */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: 16px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .panel-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .panel-title { font-size: 14px; font-weight: 700; color: var(--ink); }
+    .panel-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .status-tag {
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #F1F5F9;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    /* Pure SVG Bar Chart */
+    .bar-list { display: flex; flex-direction: column; gap: 11px; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 88px 1fr 40px;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 6px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      text-align: left;
+      width: 100%;
+      transition: background 0.15s ease;
+    }
+    .bar-row:hover { background: #F8FAFC; }
+    .bar-name { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+    .bar-track {
+      height: 22px;
+      background: #F1F5F9;
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 8px;
+      transition: width 0.25s ease, opacity 0.2s ease;
+    }
+    .bar-val { font-size: 12.5px; font-weight: 700; color: var(--ink-2); text-align: right; }
+
+    /* Pure SVG Donut Chart */
+    .donut-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 16px;
+      min-height: 196px;
+      flex-wrap: wrap;
+    }
+    .donut-svg-box {
+      position: relative;
+      width: 176px;
+      height: 176px;
+      flex-shrink: 0;
+    }
+    .donut-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .donut-center-num { font-size: 24px; font-weight: 700; color: var(--ink); line-height: 1; }
+    .donut-center-lbl { font-size: 11px; color: var(--muted); margin-top: 3px; }
+    .donut-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      min-width: 145px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      font-size: 12.5px;
+      color: var(--ink-2);
+      transition: all 0.15s ease;
+      width: 100%;
+    }
+    .legend-item:hover { background: #F8FAFC; border-color: var(--border); }
+    .legend-item.active { background: var(--pku-soft); border-color: #FECDD3; color: var(--pku); font-weight: 600; }
+    .legend-left { display: flex; align-items: center; gap: 7px; }
+    .legend-dot { width: 9px; height: 9px; border-radius: 999px; flex-shrink: 0; }
+    .legend-val { font-weight: 700; font-size: 12px; }
+
+    /* Filter Bar */
+    .filter-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94A3B8;
+      font-size: 14px;
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      padding: 9px 34px 9px 36px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      font-size: 13.5px;
+      color: var(--ink);
+      outline: none;
+      transition: all 0.15s ease;
+    }
+    .search-input:focus {
+      background: #fff;
+      border-color: var(--pku);
+      box-shadow: 0 0 0 3px rgba(140, 21, 21, 0.12);
+    }
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: #94A3B8;
+      padding: 4px 6px;
+      font-size: 13px;
+    }
+    .clear-btn:hover { color: var(--ink); }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .select-ctl {
+      padding: 8px 11px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 13px;
+      color: var(--ink-2);
+      outline: none;
+    }
+    .select-ctl:focus { border-color: var(--pku); }
+    .seg-group {
+      display: inline-flex;
+      background: #F1F5F9;
+      padding: 3px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      transition: all 0.15s ease;
+    }
+    .seg-btn.active {
+      background: #fff;
+      color: var(--ink);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Filter Pills */
+    .pill-rows { display: flex; flex-direction: column; gap: 10px; }
+    .pill-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill-lbl { font-size: 12px; font-weight: 600; color: #94A3B8; width: 36px; flex-shrink: 0; }
+    .pill-wrap { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; flex: 1; }
+    .pill {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink-2);
+      transition: all 0.14s ease;
+      white-space: nowrap;
+    }
+    .pill:hover { background: #F8FAFC; border-color: #CBD5E1; }
+    .pill.active {
+      background: var(--pku);
+      border-color: var(--pku);
+      color: #fff;
+    }
+    .pill span { opacity: 0.78; margin-left: 3px; font-size: 11px; }
+
+    /* Results Bar */
+    .results-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 0 2px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .results-meta { font-weight: 600; color: var(--ink-2); }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .post-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    .post-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: #CBD5E1;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .badge-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .id-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: none;
+      background: #0F172A;
+      color: #fff;
+      transition: background 0.15s ease;
+    }
+    .id-chip:hover { background: var(--pku); }
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    .star-btn {
+      border: none;
+      background: transparent;
+      font-size: 18px;
+      line-height: 1;
+      padding: 4px;
+      border-radius: 8px;
+      color: #CBD5E1;
+      transition: all 0.15s ease;
+    }
+    .star-btn:hover { background: #F1F5F9; color: #F59E0B; }
+    .star-btn.starred { color: #F59E0B; }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: color 0.15s ease;
+    }
+    .card-title:hover { color: var(--pku); }
+    .card-summary {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.6;
+      margin-top: 8px;
+    }
+    .card-foot {
+      padding-top: 12px;
+      border-top: 1px solid #F1F5F9;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: #94A3B8;
+    }
+    .detail-link {
+      border: none;
+      background: transparent;
+      color: var(--pku);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .detail-link:hover { text-decoration: underline; }
+
+    /* Table View */
+    .table-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    thead tr {
+      background: #F8FAFC;
+      border-bottom: 1px solid var(--border);
+      font-size: 11.5px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    th, td { padding: 12px 14px; vertical-align: top; }
+    tbody tr { border-bottom: 1px solid #F1F5F9; transition: background 0.12s ease; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: #F8FAFC; }
+    .tbl-title { font-size: 13.5px; font-weight: 700; color: var(--ink); cursor: pointer; }
+    .tbl-title:hover { color: var(--pku); }
+    .tbl-sum { font-size: 12.5px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+
+    /* Highlight */
+    mark.hl {
+      background: #FEF08A;
+      color: var(--ink);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    /* Empty State */
+    .empty-box {
+      background: #fff;
+      border: 1px dashed #CBD5E1;
+      border-radius: var(--radius);
+      padding: 44px 20px;
+      text-align: center;
+    }
+    .empty-title { font-size: 15px; font-weight: 700; margin-top: 8px; }
+    .empty-desc { font-size: 13px; color: var(--muted); margin: 6px 0 16px; }
+
+    /* Modals */
+    .modal-mask {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .hidden { display: none !important; }
+    .modal-box {
+      background: #fff;
+      border-radius: 18px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.25);
+    }
+    .modal-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid #F1F5F9;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-close {
+      border: none;
+      background: transparent;
+      font-size: 16px;
+      color: #94A3B8;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+    .modal-close:hover { background: #F1F5F9; color: var(--ink); }
+    .modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .summary-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .summary-box-lbl { font-size: 11.5px; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+    .summary-box-text { font-size: 14.5px; color: var(--ink); line-height: 1.65; }
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .rel-list { display: flex; flex-direction: column; gap: 8px; }
+    .rel-btn {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: #fff;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      transition: all 0.15s ease;
+    }
+    .rel-btn:hover { border-color: #FDA4AF; background: #FFF1F2; }
+    .rel-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #F1F5F9;
+      color: var(--ink-2);
+      padding: 2px 7px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .rel-title { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+    .json-pre {
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 14px;
+      border-radius: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      line-height: 1.55;
+      overflow: auto;
+      max-height: 52vh;
+      white-space: pre;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #fff;
+      padding: 14px 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      background: #0F172A;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .charts-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      .brand-title { font-size: 15px; }
+      .kpi-num { font-size: 24px; }
+      .bar-row { grid-template-columns: 76px 1fr 34px; }
+      .results-tip { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">燕园</div>
+        <div>
+          <div class="brand-title">校内保研信息索引 · 2023–2026 干货库</div>
+          <div class="brand-sub">精选 100 条脱敏保研干货 · 零外部依赖秒开 · 保留 #洞号 便于溯源</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btn-bookmark-filter" type="button" class="btn">
+          <span id="bookmark-filter-star">☆</span>
+          <span>我的收藏</span>
+          <span id="header-bookmark-count" class="count-chip">0</span>
+        </button>
+        <button id="btn-export-json" type="button" class="btn btn-primary">导出 JSON</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container stack">
+      <!-- KPI Strip -->
+      <section class="kpi-grid" aria-label="核心统计指标">
+        <div class="kpi-card">
+          <div class="kpi-label">当前匹配干货帖</div>
+          <div class="kpi-val-row">
+            <span id="kpi-matched" class="kpi-num">100</span>
+            <span id="kpi-total-sub" class="kpi-sub">/ 共 100 条</span>
+          </div>
+          <div id="kpi-filter-hint" class="kpi-foot">覆盖 5 大学科与 5 类信息</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">2025–2026 近两年实录</div>
+          <div class="kpi-val-row">
+            <span id="kpi-2026" class="kpi-num red">77</span>
+            <span id="kpi-2026-pct" class="kpi-pill red">77%</span>
+          </div>
+          <div class="kpi-foot">数据时效更新至 2026-12</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">政策解读与避坑预警</div>
+          <div class="kpi-val-row">
+            <span id="kpi-alert" class="kpi-num amber">47</span>
+            <span id="kpi-alert-pct" class="kpi-pill amber">47%</span>
+          </div>
+          <div class="kpi-foot">含强基新政、软微与清北复交避坑</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">个人收藏夹</div>
+          <div class="kpi-val-row">
+            <span id="kpi-bookmarks" class="kpi-num green">0</span>
+            <span class="kpi-sub">条已标记</span>
+          </div>
+          <div class="kpi-foot">浏览器本地缓存 · 随时回看与导出</div>
+        </div>
+      </section>
+
+      <!-- Charts -->
+      <section class="charts-grid" aria-label="可视化分布">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-title">学科方向分布（点击柱条快速筛选）</div>
+              <div class="panel-desc">实时联动当前搜索、年份与类型条件</div>
+            </div>
+            <span id="chart-cat-badge" class="status-tag">全部方向</span>
+          </div>
+          <div id="category-bars" class="bar-list"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-title">信息类型结构（点击色块筛选）</div>
+              <div class="panel-desc">面经 / 预推免 / 时间线 / 政策 / 避坑</div>
+            </div>
+            <span id="chart-type-badge" class="status-tag">全部类型</span>
+          </div>
+          <div class="donut-wrap">
+            <div class="donut-svg-box">
+              <svg id="type-donut-svg" viewBox="0 0 180 180" width="176" height="176" aria-label="信息类型环形图"></svg>
+              <div class="donut-center">
+                <div id="donut-total" class="donut-center-num">100</div>
+                <div class="donut-center-lbl">当前条数</div>
+              </div>
+            </div>
+            <div id="type-legend" class="donut-legend"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filters -->
+      <section class="panel" aria-label="检索与筛选">
+        <div class="filter-top">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input id="search-input" type="text" class="search-input" placeholder="搜索洞号（如 #8411303）、院系或项目（高金/汇丰/软微/法硕/强基/燕京）… 按 / 聚焦" />
+            <button id="btn-clear-search" type="button" class="clear-btn hidden" aria-label="清空搜索">✕</button>
+          </div>
+          <div class="controls-row">
+            <select id="year-select" class="select-ctl" aria-label="按年份筛选">
+              <option value="全部">全部年份 (2023–2026)</option>
+              <option value="2026">仅看 2026 年</option>
+              <option value="2025">仅看 2025 年</option>
+              <option value="2024">仅看 2024 年</option>
+              <option value="2023">仅看 2023 年</option>
+            </select>
+            <select id="sort-select" class="select-ctl" aria-label="排序方式">
+              <option value="id_desc">最新洞号优先</option>
+              <option value="id_asc">较早洞号优先</option>
+              <option value="category">按学科方向分组</option>
+            </select>
+            <div class="seg-group" role="group" aria-label="视图切换">
+              <button id="view-cards" type="button" class="seg-btn active">卡片</button>
+              <button id="view-table" type="button" class="seg-btn">列表</button>
+            </div>
+            <button id="btn-reset-all" type="button" class="btn">重置</button>
+          </div>
+        </div>
+        <div class="pill-rows">
+          <div class="pill-row">
+            <span class="pill-lbl">方向</span>
+            <div id="category-pills" class="pill-wrap"></div>
+          </div>
+          <div class="pill-row">
+            <span class="pill-lbl">类型</span>
+            <div id="type-pills" class="pill-wrap"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <div class="results-bar">
+        <div id="results-meta" class="results-meta">共展示 100 条保研干货帖</div>
+        <div class="results-tip">点击任意 #洞号 可直接复制回树洞检索原文</div>
+      </div>
+
+      <section id="posts-container" aria-label="保研帖子列表"></section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>校内保研信息索引 · 全部内容已脱敏提炼，仅保留客观经验与原帖 #洞号</div>
+      <div>数据快照：2026-12 · 零外部 CDN 依赖，支持微信/手机端秒开，请以各院系官方通知为准</div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="modal-mask hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <div id="modal-badges" class="badge-row" style="margin-bottom:8px;"></div>
+          <h3 id="modal-title" style="font-size:16px;font-weight:700;line-height:1.4;"></h3>
+        </div>
+        <button id="modal-close" type="button" class="modal-close" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-box">
+          <div class="summary-box-lbl">脱敏核心干货摘要</div>
+          <p id="modal-summary" class="summary-box-text"></p>
+        </div>
+        <div class="modal-actions">
+          <button id="modal-copy-id" type="button" class="btn btn-primary">复制洞号回树洞查阅</button>
+          <button id="modal-copy-json" type="button" class="btn">复制单条 JSON</button>
+          <button id="modal-toggle-bookmark" type="button" class="btn">☆ 加入收藏</button>
+        </div>
+        <div>
+          <div class="summary-box-lbl" style="margin-bottom:8px;">同方向高相关推荐</div>
+          <div id="modal-related" class="rel-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Modal -->
+  <div id="export-modal" class="modal-mask hidden" role="dialog" aria-modal="true" aria-labelledby="export-modal-title">
+    <div class="modal-box" style="max-width:760px;">
+      <div class="modal-head">
+        <div>
+          <h3 id="export-modal-title" style="font-size:16px;font-weight:700;">导出当前筛选数据（POSTS_DATA）</h3>
+          <div id="export-modal-sub" class="panel-desc"></div>
+        </div>
+        <button id="export-close" type="button" class="modal-close" aria-label="关闭导出弹窗">✕</button>
+      </div>
+      <div class="modal-body">
+        <pre id="export-preview" class="json-pre"></pre>
+        <div class="modal-actions" style="justify-content:flex-end;">
+          <button id="export-copy-btn" type="button" class="btn">一键复制 JSON</button>
+          <button id="export-download-btn" type="button" class="btn btn-primary">下载 .json 文件</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const POSTS_DATA = [
+  {
+    "id": "#8411303",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "上交高金General方向夏令营全英文笔试真题拆解",
+    "summary": "笔试90分钟全英文作答，含16道债券与年金折现单选（每题3分）及4道财务目标、负现金流、多方财务指标简答（每题13分）。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8277891",
+    "category": "经管金融",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "北大汇丰商学院保研单一批次政策与参营论文要求",
+    "summary": "按研招办要求仅保留夏令营（经济金融论坛）唯一批次，取消九月预推免；参营论文以经金实证主题为佳，门槛相对友好且往年无笔试。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7614302",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "清华五道口与经管MiM确认时间冲突及项目取舍",
+    "summary": "清华推免系统仅允许确认一个offer，MiM与五道口放榜存在时间差；MiM侧重交换与泛商科出路，五道口偏体制资源且考勤较严。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7595660",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "清华经管与五道口夏令营及预推免双重筛选提醒",
+    "summary": "部分项目在夏令营初筛后不直接发铁offer，预推免阶段仍会二次筛选甚至不再放行入营，建议避免单押单一项目并留足备选。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7785112",
+    "category": "经管金融",
+    "type": "时间线",
+    "year": "2025",
+    "title": "清华经管与五道口夏令营成绩单及排名提交节点",
+    "summary": "夏令营报名时前六学期排名通常尚未公布，实际仍多采用前五学期成绩单与排名，建议6月初考试周前提前打印盖章成绩单备用。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8048377",
+    "category": "经管金融",
+    "type": "时间线",
+    "year": "2026",
+    "title": "港新经管硕博夏令营申请时间线与留位费避坑",
+    "summary": "港新夏令营多于3月开启（港中文/港科大PhD含笔试，港大无），留位费期限常仅两周（硕士约6–13万+），可致电申请适当延期。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8440031",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "汇丰金管、复旦泛海EMF与港新商科项目对比",
+    "summary": "汇丰学制长利于补实习与泛体制就业但管理较严，复旦泛海2–3年学制灵活且偏金融，港新一年硕节奏快需大四即冲刺暑期实习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8481986",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "北大汇丰金融硕与港大商学院泛体制就业对比",
+    "summary": "若意向回京及银行总行、国央企等泛体制岗位，本土三年制北大汇丰在身份认可与实习缓冲期上优于境外一年制港校商科硕士。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8425859",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "复旦管院候补与泛海国金系统单志愿互斥取舍",
+    "summary": "复旦推免系统同批次仅限填报单一项目，管院候补不公布具体位次；若无保底且追求稳妥上岸，可评估转向竞争略缓的泛海国金。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8484822",
+    "category": "经管金融",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "经管院系推免名额缺口与接收offer不匹配风险",
+    "summary": "“应推尽推”前提是申请人数未超学院名额；若排名靠后虽获外校接收考核通过仍存在名额风险，需提前核实本院当年推免划线比例。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8348372",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "信科CS/AI保研形势、进组时机与选课节奏建议",
+    "summary": "信科本校竞争加剧，AI方向建议大一下至大二上尽早进强组积累顶会产出；绩点稳住3.5左右即可，大三降低课业负荷专攻科研。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8420358",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "信科CS夏令营入营与优营缩水及课题组防养鱼提醒",
+    "summary": "2026年计智软微进营与优营率明显收紧，出现3.55绩点软微夏令营被拒案例；切忌单押某课题组口头承诺，应多线套磁并备好外语。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8437739",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "信科本校六大学院2026年夏令营优营比例汇总",
+    "summary": "统计显示智能33/38、计院108/133、电子45/67、集电50/78、软微31/78（另有递补）、AI院入营18人，本校整体保研率约五成出头。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8436984",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "信科电子类保研供需缺口与三院优营名额统计",
+    "summary": "电子、集电与软微三院优营中来自信科学生共83人（递补11人），而电子类含强基总人数超150人，建议电子方向早做多手准备。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8570217",
+    "category": "计算机/工科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "软微网安方向夏令营及预推免录取门槛与默拒反馈",
+    "summary": "软微网安竞争异常激烈，出现绩点3.7+且具多段AI科研经历仍未通过的案例，未收到邮件通知通常视为默拒，需提前准备备选方案。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8396845",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "软微高端芯片夏令营面试后限时确认优营避坑",
+    "summary": "部分方向面试结束后会由意向课题组直接致电要求十分钟内确认优营，与常规录取后双选预期不符，参营前务必摸清导师方向与规则。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8405428",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "软微关键软件夏令营优营联系导师与双选避坑",
+    "summary": "获邮件优营但未绑定强约束导师前，选择某课题组前应充分调研其培养氛围与工作量要求，避免盲目绑定导致后续实习与毕业受限。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8445399",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "软微专硕夏令营学费标准与三年补助发放政策核实",
+    "summary": "软微专硕学费约3万/年（共9万），26级起按研一1500元×10月、研二研三3000元×10月合计发放7.5万补助，但实际依赖导师执行。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8338509",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "信科保研修课要求与强基转段政策发布时间",
+    "summary": "信科教务反馈当年准确保研政策多于8月底公布，往年核心硬性要求为必修课无不及格；强基生自带转段资格且先修课要求不同。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8057716",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "信科新保研政策百分制加权替代四分制绩点影响",
+    "summary": "新政以百分制加权平均取代四分制绩点，等级制中A+至A-均计100分、B+计85分，高分段区分度下降但单科低分冲击依然显著。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8209613",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "前沿交叉学科研究院CS/AI保研强委员会制特点",
+    "summary": "叉院多数项目因首年轮转实行强委员会初筛（大数据中心等对绩点有较高门槛），即便已有导师意向仍可能因绩点在材料关被刷。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8445488",
+    "category": "计算机/工科",
+    "type": "时间线",
+    "year": "2026",
+    "title": "物院本科生进组科研、选导师与本研立项时间线",
+    "summary": "物院推出率高而核心在接收，大二下本研立项前应于大一暑假至大二寒假完成调研并进组，既能提前占坑也可低成本试错科研适配度。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8347345",
+    "category": "计算机/工科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "数院强基与非强基保研考核政策及专业方向去向",
+    "summary": "数院强基与非强基均需共同参加初筛与笔面试；强基虽自带推免资格但禁止外保且校内跨保受限，信息科学方向多跟信科/智能导师科研。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8584652",
+    "category": "人文社科",
+    "type": "时间线",
+    "year": "2026",
+    "title": "北大法学院2026年推免保研与法考完整时间线",
+    "summary": "系统梳理支教保研、直博、法本/非法本法硕、外校法学院复试及法考综测节点；中国政法等外校复试与本校高度撞期需提前取舍。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8596918",
+    "category": "人文社科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "法学院法律综合专硕保研制度与清复交人门槛对比",
+    "summary": "区分本校“推出”与接收考核两环节；外校学硕门槛高，清华多需前5%且英语突出，人大约前10%–20%，上交重英语，复旦相对友好。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8607918",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "法本中游排名投递清人北专硕复盘与海投策略",
+    "summary": "2026年外校入营门槛骤升，出现排名10%–25%均未入人大专硕营的情况；切忌迷信往年经验，应提前扩大投递面做好保底。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8603150",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "法学院专硕考核变动、笔试复习与兼顾法考策略",
+    "summary": "政策调整后专硕65个名额约180人竞争，笔试重考点快速识别而非深挖学术；建议以熟悉课程PPT结合法考进度，日均专注8小时稳步推进。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8611586",
+    "category": "人文社科",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "法学中游排名外保上交凯原法学院笔面试与成本提醒",
+    "summary": "上交入营重英语与来沪意愿、专硕40%左右亦有入营机会，笔试偏论述、面试重简历；但专硕学费8万且已不提供宿舍，租房成本高。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7678282",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2025",
+    "title": "中文系当代文学夏令营收缩与九推分流经验",
+    "summary": "中文方向多数高校夏令营取消或优营效力模糊（仅少数明确铁offer），九推高度撞车；建议同方向尽早互通意向合理分流并完成两轮复习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7685191",
+    "category": "人文社科",
+    "type": "时间线",
+    "year": "2025",
+    "title": "中文系强基当代文学排名算法、选课与复习时间线",
+    "summary": "强基排名按文学类强基小分母计算，需警惕小基数波动；大三宜多选目标方向小班课建立学术联系，暑期以课程笔记+教材专著+前沿论文推进。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8597804",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "中文系比较文学2026年多校预推免时间线与撞期复盘",
+    "summary": "2026年文学夏令营普遍停办，主战场转至7–9月预推免（复旦7月报名9月面试，与北大基本二选一）；建议提前联系外校教研室防撞期。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7907658",
+    "category": "人文社科",
+    "type": "政策解读",
+    "year": "2025",
+    "title": "中文系本系保研绩点门槛与公共基础课权重说明",
+    "summary": "本系保研以总绩点作为初审门槛，热门小方向初审绩点要求偏高；公共基础课只要不低于80分通常影响有限，核心仍看专业积累与复试。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8580981",
+    "category": "人文社科",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "信管本系及复旦DSBA、浙大公管等保研项目全景汇总",
+    "summary": "本系图情/出版常需前30%（学费12万/8万，无本系保护池）；复旦DSBA3–4月开营考数理与Python，浙大公信资管面试20分钟含英文与简历。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8568008",
+    "category": "人文社科",
+    "type": "时间线",
+    "year": "2026",
+    "title": "北大支教保研全流程时间线与笔面试考核拆解",
+    "summary": "8月底发通知、9月初笔面试、9月中院系复试，笔试90分钟考研支团条例/时政/行测且题量大，进面比约1:1.5，需提前备齐盖章材料。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7047481",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "文转商跨保清北复交经管全流程规划与避坑总纲",
+    "summary": "系统覆盖文科跨保商科的动机厘清、经双与实习准备、项目差异、投递策略及笔面试要点，明确中游绩点配合经双与核心实习仍有上岸机会。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7976350",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "理工及医学部跨保金融商科复合背景优势与准备要点",
+    "summary": "金融机构愈发看重理工/医学+经管复合背景，面试高频追问跨专业比较优势；建议大三寒假起明确细分金融项目特点并补齐对口实习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7713485",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2025",
+    "title": "人文经双跨保清北金融硕背景画像与实习逻辑建议",
+    "summary": "高绩点+高托福+多段咨询/战投/行研/投行实习可冲刺清北复金融硕；兼具互联网与金融实习并非减分项，关键在于讲清动机与职业规划。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8566293",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "社科30%边缘排名跨保汇丰、复旦DDIM与港大经验",
+    "summary": "社科前30%配经双与少量实习，通过同步投递Top2泛商科、复旦管院DDIM及港大提前批可斩获多份offer；大三上交换不影响综测但需权衡实习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8595666",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "人文中游绩点跨保北大非法本法硕与STL政策变动",
+    "summary": "北大法学院属强考核型，50%绩点配民刑先修与法学挑战杯仍可凭笔面试逆袭；2026年STL取消预推免仅留两期夏令营，切勿错过报名截止。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8598885",
+    "category": "跨保热门",
+    "type": "时间线",
+    "year": "2026",
+    "title": "人文社科跨保上交凯原、STL与北大法硕三连优营经验",
+    "summary": "大二下确立方向，大三上选修核心法学课并主攻法学相关挑战杯与跨学科论文；注意上交与STL均不公示具体招生名额，需结合位次预判风险。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8642325",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "非法本跨保北大与人大法硕国际化背景加分点解析",
+    "summary": "人文社科15%–20%配法学跨学科项目与泛体制实习可获北大、人大非法本法硕offer；面试中海外参访交换等经历对展示英语与多样性加分明显。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8483108",
+    "category": "跨保热门",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "2026年强基计划跨保法硕（非法学）与经管限制新政",
+    "summary": "经向校研招办核实，2026年起强基生除继续受限于02、12学科及软微金科外，新增禁止跨保法学院非法本法硕，理工科方向暂不受限。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8678798",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "信科低绩点跨保心理学院经历与强委员会制绩点警示",
+    "summary": "绩点3.3虽跨保心院成功，但申请叉院等强委员会制项目时即使获导师推荐仍因绩点在材料关被刷，切忌因弱委员会院系习惯而放任低绩点。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8627450",
+    "category": "跨保热门",
+    "type": "预推免",
+    "year": "2026",
+    "title": "外院系跨保北大中文与北师大文创批复盘与双学位建议",
+    "summary": "跨保当代文学无需强求修读中双，核心在于高质量本方向学年论文与早做规划；北师大文创批为三年双导师学硕，且倾向将本方向列为首志愿。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7142832",
+    "category": "公共政策",
+    "type": "夏令营面经",
+    "year": "2025",
+    "title": "社科背景斩获清华公管与清华MiM及燕京笔试复盘",
+    "summary": "社科本科仅修过高数D亦可成功申请清华公管与清华MiM等管理政策项目，对本科数学先修无硬性门槛，建议提前统筹外语、交换与实习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7540497",
+    "category": "公共政策",
+    "type": "夏令营面经",
+    "year": "2025",
+    "title": "北大燕京学堂经管方向与清华MiM项目定位对比",
+    "summary": "燕京学堂主打全奖、国际化社群与跨学科社科体验，清华MiM胜在纯经管学位背书且录取具玄学性；二者报名不冲突建议同步投递再权衡。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7618812",
+    "category": "公共政策",
+    "type": "政策解读",
+    "year": "2025",
+    "title": "北大燕京学堂取消预推免仅保留夏令营批次提醒",
+    "summary": "燕京学堂调整招生节奏取消九月预推免，仅通过夏令营选拔；因其入营名单与清华MiM、五道口及法硕高度重合，意向者务必抓住夏令营窗口。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8372381",
+    "category": "公共政策",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "北大国际关系学院学硕改专硕趋势与排名门槛参考",
+    "summary": "国关本院出现学硕改专硕趋势且复试多在9月较晚，往年本院前15%–20%相对稳妥，25%左右属边缘区间，外校复旦人大亦较看重高排名。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8311587",
+    "category": "公共政策",
+    "type": "预推免",
+    "year": "2026",
+    "title": "国关学硕改专硕/直博背景下跨保直博与留学双线规划",
+    "summary": "国关取消学硕转向专硕与直博后存在接收外院系直博可能，直博笔试偏流程而重导师认可与论文；双线准备优先级应为先考雅思再推进论文。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8246505",
+    "category": "公共政策",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "社科公共政策类院系改专硕潮下的保研与降保策略",
+    "summary": "多所顶尖高校社科与政策类院系陆续出现学硕改专硕风声，经济预算有限且无实习者可优先考虑复旦/浙大等三年制公管社科学硕降低成本。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5282178",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2023",
+    "title": "清华经管/五道口互斥与上海复旦/高金批次选择避坑",
+    "summary": "清华经管MoF与五道口MF全批次互斥，复旦管院/泛海/经院同批次锁单志愿；北京项目宜早批投递，高金中后批次竞争相对缓和。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5916456",
+    "category": "经管金融",
+    "type": "时间线",
+    "year": "2024",
+    "title": "光华保研春季营、夏令营与九推五六学期绩点节点",
+    "summary": "金融项目多集中于春季营与夏令营，重点看前五学期排名（光华MFin二批可交六学期成绩）；推免资格则在国庆前按六学期综合评定。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5076383",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2023",
+    "title": "经院金融系推免名额供需与复旦泛海二批投递门槛",
+    "summary": "经院金融系部分前排选择出国或外保后，本院夏令营竞争相对可控；专排50%–60%配合多段投行与PE/VC实习仍可通过复旦泛海简历初筛。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5913347",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2024",
+    "title": "清华经管深圳班改深研院后筛选特点与泛体制权衡",
+    "summary": "清华经管深圳项目归口深研院后简历初筛规律变化较大，清北背景亦可能未进面；若偏泛体制看重头衔，建议与汇丰及上海项目同步保底。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7139634",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2025",
+    "title": "复旦管院GMiF首轮面试偏二级市场实务考核复盘",
+    "summary": "复旦管院GMiF首轮面试高频追问二级市场投研实务问题，非二级实习背景容易措手不及；即使进入候补队列仍有后续捞人转正机会。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7519527",
+    "category": "经管金融",
+    "type": "政策解读",
+    "year": "2025",
+    "title": "清华经管BA与MiM夏令营绩点与排名核心门槛参考",
+    "summary": "清华经管BA与MiM均高度看重本科专业相对排名而非绝对绩点（参考约3.75左右），同时对英语口语与综合背景提出较高要求。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7331556",
+    "category": "经管金融",
+    "type": "政策解读",
+    "year": "2025",
+    "title": "清华经管与五道口夏令营考核效力变动风险复盘",
+    "summary": "头部经管夏令营存在临时调整考核安排及优营效力的政策不确定性，建议同步投递光华、经院、汇丰及复交等项目分散风险。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8411363",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "上交高金FinTech方向夏令营笔试数理考核重点",
+    "summary": "高金FinTech方向笔试显著区别于General方向，核心考察微积分、线性代数与概率论在金融场景中的数学建模与计算应用。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8409277",
+    "category": "经管金融",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "上交高金夏令营改闭卷纸笔全英文考核与无北京场变动",
+    "summary": "2026年高金夏令营取消北京场且笔试由机考改为闭卷纸笔全英文作答，FinTech计算题需兼顾英文审题与规范推导，务必提前演练。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8414750",
+    "category": "经管金融",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "上交高金FinTech群面英文问答与量化简历准备要点",
+    "summary": "高金FinTech面试整体友好且紧扣简历中的量化项目提问，建议提前准备常见英文表述，遇复杂专业术语可礼貌沟通辅以中文说明。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8418440",
+    "category": "经管金融",
+    "type": "预推免",
+    "year": "2026",
+    "title": "复旦管院DSBA无夏令营直走预推免难度与8月截止提醒",
+    "summary": "复旦管院DSBA等项目主要依托早期营选拔，后续推免8月上旬即截止且不再补录；未参营者除非排名顶尖且实习过硬，否则上岸难度极大。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8497255",
+    "category": "经管金融",
+    "type": "预推免",
+    "year": "2026",
+    "title": "经管保研边缘人选软微金科与港校申请权衡",
+    "summary": "软微金科课程培养较宽松、支持校外租房长期实习，更适合留京及泛体制路径；若计划赴大湾区就业，申请港校商科性价比更高。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5562036",
+    "category": "经管金融",
+    "type": "时间线",
+    "year": "2023",
+    "title": "经管中游成绩海投型选手前期规划与梯队投递策略",
+    "summary": "中游成绩配合复合实习经历可通过避开最拥挤第一梯队、广投中坚与保底商科项目的海投策略实现高转化率，前期宜多向前辈核实项目偏好。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7282593",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "信科强基夏令营导师口头承诺避坑与转考软微警示",
+    "summary": "夏令营前务必向意向课题组确认是否走强基转段及明确名额承诺，若某课题组答复模棱两可切忌轻信，需尽早寻找备选或规划统考。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7537822",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "物院强基夏令营被拒复盘与专业基础/跨保限制警示",
+    "summary": "物院九推通常不放名额且强基受限难以跨保，切忌靠考前突击刷题维持虚高绩点；夏令营面试直击基础物理理解，扎实掌握核心课至关重要。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8381946",
+    "category": "计算机/工科",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "中科院理论物理所夏令营中游绩点优营与方向调剂复盘",
+    "summary": "物院中游成绩（约50%–60%）即便未提前深度套磁亦有获中科院理论物理所优营的可能，但存在方向调剂风险，提前沟通意向组更稳妥。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8398486",
+    "category": "计算机/工科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "应用物理强基生冲刺软微网安与集成方向九推分析",
+    "summary": "未修四大核心课且低绩点无科研的应用物理强基生九推网安难度极大，相较之下软微集成方向专业更对口且有一定政策倾斜。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8635372",
+    "category": "计算机/工科",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "软微关键软件、网安与统考导师池及实习自由度对比",
+    "summary": "软微关键软件曾因考勤打卡引发争议，相较之下网安方向与统考入学的导师池自由度更高，更利于自主安排校外实习。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8681318",
+    "category": "计算机/工科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "物院强基逆境突围保研中科院物理所经历与心态复盘",
+    "summary": "强基中后段学生面对高难度专业课无需自我否定，及时止损调整目标方向并把握中科院物理所等院所推免通道，同样能顺利上岸。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6708501",
+    "category": "人文社科",
+    "type": "政策解读",
+    "year": "2024",
+    "title": "中文系2024年强基转段与各二级方向保研经验总索引",
+    "summary": "集中汇总中文系儿童文学、比较文学、当代文学与民间文学等多方向笔面试特点及压力面复盘，揭示外校中文审核趋严背景下的备考重点。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7690635",
+    "category": "人文社科",
+    "type": "时间线",
+    "year": "2025",
+    "title": "法学院学硕/专硕名额分布、保研资格与法考节点总览",
+    "summary": "本校法学院学硕约20余名额、专硕约40名额，本校生报名基本均有考试机会；保研资格需前60%且无挂科，复试紧邻法考需统筹节奏。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6690344",
+    "category": "人文社科",
+    "type": "避坑指南",
+    "year": "2024",
+    "title": "北大法学院学硕专硕兼报系统填报、材料与面试避坑",
+    "summary": "北大以纸质申请表为准，专硕填综绩、学硕填专绩；成绩单须交原件，本校推荐信助理教授可签，且英语自我介绍大概率保留须提前背熟。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6316046",
+    "category": "人文社科",
+    "type": "时间线",
+    "year": "2024",
+    "title": "法学院保研失利转申海外LLM与NUS JD双线规划",
+    "summary": "面向保研不顺的法本同学，梳理半DIY申请美国T14 LLM与新国立两年制JD的时间节点，建议保研季同步留好语言成绩与实习以防全空。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5506269",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2023",
+    "title": "法本40%中游排名夏令营失利后预推免逆袭本校专硕",
+    "summary": "法本绩点40%左右在夏令营易被外校初审刷掉，预推免阶段可投浙大/南大/北师作保底，同时全力冲刺本校“一考定胜负”的专硕考核。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8233963",
+    "category": "人文社科",
+    "type": "政策解读",
+    "year": "2026",
+    "title": "北大法本法硕专硕考核不确定性及三学期课业与实习体验",
+    "summary": "本校专硕笔试重请求权基础分析方法且结果具随机性；入学后需三学期修满学分、专必分散全周，学期中找全职法务实习难度较大。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8419912",
+    "category": "人文社科",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "人大法本法硕夏令营法条笔试与无思考时间群面真题",
+    "summary": "笔试90分钟考刑民各一大题偏法条理解；6人群面无简历环节，含1分钟自介、无思考时间抽题作答3分钟及开放式法治综合素质问答。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6678258",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2024",
+    "title": "中文系民间文学外保北师大、复旦与人大民俗学学位对比",
+    "summary": "北师大民文预推免名额充裕且对35%左右简历较友好；复旦与人大民俗学部分归属社会学系授法学学位，8月中旬截止需核清学位属性。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7685506",
+    "category": "人文社科",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "中文系低排名纯学术保研本校面试与降级外保教训",
+    "summary": "排名55%–65%的文学方向同学切勿提前自我设限放弃投递本校面试，同时若坚持纯学术路线应尽早明确降级外保底线院校并完善学年论文。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7742385",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2025",
+    "title": "中文系九推保底社科大研招网时间线与文学史笔试拆解",
+    "summary": "社科大直走研招网九推（9月底截止）适合作为学术深造保底；各小方向仅招1–2人，复试含上下午各3小时中国文学史与文艺理论笔试。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6690343",
+    "category": "人文社科",
+    "type": "避坑指南",
+    "year": "2024",
+    "title": "人文院系外校夏令营防鸽拒录与本校单次面试淘汰警示",
+    "summary": "部分外校夏令营对清北背景存在防鸽顾虑，且本校系内常实行单次面试定胜负；切忌过度依赖前期导师口头反馈，须准备多梯度保底方案。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8603310",
+    "category": "人文社科",
+    "type": "预推免",
+    "year": "2026",
+    "title": "中文系古代文学各断代方向保研冷热与录取分布参考",
+    "summary": "中文系古代文学保研中明清与宋元方向报考最为集中且上岸人数居多，先秦两汉方向报考人数极少，选定细分方向前宜充分评估竞争格局。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5251626",
+    "category": "人文社科",
+    "type": "夏令营面经",
+    "year": "2023",
+    "title": "夏令营中英文学硕/专硕通用材料打磨与防挖坑面试指南",
+    "summary": "简历、个人陈述与参营论文是面试提问核心来源，宁可保守撰写也切忌堆砌无把握经历；提交前宜请曾获同项目offer的前辈逐项把关。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5506420",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2023",
+    "title": "人文跨保清北复交人非法本法硕五校考核风格对比",
+    "summary": "北大与人大属硬核法律知识考核（重民刑笔试与法学群面），清华、上交与复旦偏重简历面与综合潜质，其中清华入营环节高度卡绩点。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5507150",
+    "category": "跨保热门",
+    "type": "时间线",
+    "year": "2023",
+    "title": "社科前10%无实习无双学位跨保清北非法本法硕一年复盘",
+    "summary": "社科前10%即便无实习、无法学双学位及托福雅思，通过提前选修法学院核心专业课与通选课、拉长一年备考周期仍可成功上岸清北法硕。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5507603",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2023",
+    "title": "人文20%–30%跨保上交/复旦/人大非法本法硕夏令营攻略",
+    "summary": "20%–30%排名配高英语成绩（六级600+/雅思7.0）可在夏令营斩获复交人候补转正；注意上交仅设夏令营（5月报名）且看前五学期绩点。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6696714",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2024",
+    "title": "人文强基跨保北大本部法硕与STL双优营及JD对比",
+    "summary": "人文前10%同时斩获本部法硕九推与深研院STL夏令营优营；若纠结海外JD，建议先考LSAT（170+可优先JD）再权衡国内法硕投入。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6698339",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2024",
+    "title": "北大非法本法硕三小时笔试题型与STL全英文考核拆解",
+    "summary": "本部非法本笔试3小时含民刑简答、案例分析与大作文，重基础知识背诵须留足1–2个月；STL侧重全英文考核，英语过硬者半月强化即可应对。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6705177",
+    "category": "跨保热门",
+    "type": "时间线",
+    "year": "2024",
+    "title": "人文前10%同时斩获燕京学堂与北大非法本法硕经验复盘",
+    "summary": "高绩点（前10%）、高雅思（8.0）叠加海外交换、投行/咨询/红圈所实习及刑总民总债法先修课，可同步冲击燕京学堂与北大法硕双offer。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6709785",
+    "category": "跨保热门",
+    "type": "时间线",
+    "year": "2024",
+    "title": "零法学课跨保清北上交法硕与汇丰财新多校参营时间线",
+    "summary": "人文前10%配法学相关挑战杯，即便零法学专业课与实习，通过大三下本专业与法学混投策略仍斩获清北、上交法硕及汇丰财新优营。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7715505",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "人文学部跨保金融硕全路径科普、课程刷分与行业去向",
+    "summary": "系统梳理人文跨保金融硕的项目图谱、一二级市场与泛体制去向，强调高绩点核心地位，并提供公金货银/中微中宏/计量修读与缓考退课策略。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8605678",
+    "category": "跨保热门",
+    "type": "夏令营面经",
+    "year": "2026",
+    "title": "文转商跨保斩获光华MFin与清华经管MoF北京班经验",
+    "summary": "文科背景系统规划数理与金融先修、补齐核心实习后，仍有机会同时斩获光华MFin与清华经管MoF北京班双顶尖金融硕offer。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8617457",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "国发院经济学双学位对校内外跨保实际效用客观评估",
+    "summary": "经双选修人数众多、时间与学费成本较高，单靠经双难以直接叩开本校顶尖经管大门，多用于辅佐跨保上交/人大等外校商科及完善简历。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8465579",
+    "category": "跨保热门",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "冷门人文跨保新传vs本科转入新传保研率差异对比",
+    "summary": "新传本院保研率显著偏低，若意向新传或新媒体硕士，留在原人文院系争取保研名额后再跨保新传，通常比本科直接转入新传更具优势。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#4899949",
+    "category": "公共政策",
+    "type": "政策解读",
+    "year": "2023",
+    "title": "北大与清华/人大/厦大人文强基转段及跨保政策对比",
+    "summary": "梳理清北人厦人文强基转段差异：清华日新书院除经管法外可跨保校内人文社科，北大亦开放非经管类人文社科校内转段以缓解院系容量压力。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5271895",
+    "category": "公共政策",
+    "type": "政策解读",
+    "year": "2023",
+    "title": "国关保研本院保护机制与前排分流至金融/法硕/公管去向",
+    "summary": "国关前排学生多流向金融、出国或非法本法硕，本院保研具一定内部保护；除本院外，燕京学堂、马院、教院及公管均为常见优质去向。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#5313884",
+    "category": "公共政策",
+    "type": "避坑指南",
+    "year": "2023",
+    "title": "清华新传夏令营优营一等经验与强基不能外保政策提醒",
+    "summary": "人文学部凭借头部媒体实习可冲刺清华新传夏令营优营一等（预offer），但强基计划学生受政策限制无法外保，参营前务必核实自身资格。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#6577043",
+    "category": "公共政策",
+    "type": "政策解读",
+    "year": "2024",
+    "title": "北大燕京学堂夏令营绩点比例与雅思托福高分门槛参考",
+    "summary": "燕京学堂夏令营对英语能力与绩点排名均要求较高，往年参营者普遍达雅思7.5+或托福110+，排名卡20%边缘者建议同步准备本系保底。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#7096423",
+    "category": "公共政策",
+    "type": "避坑指南",
+    "year": "2025",
+    "title": "体制内就业目标下清华公管与法学院选择优劣讨论",
+    "summary": "意向选调及体制内发展时，法学院胜在公考与司法系统专业岗位对口度广，清华公管则在基层治理与校友网络资源上具备独特优势。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8414002",
+    "category": "公共政策",
+    "type": "避坑指南",
+    "year": "2026",
+    "title": "燕京学堂与北大经院保研就业认可度及学费成本对比",
+    "summary": "若聚焦金融市场化求职，北大经院专业认可度通常高于燕京学堂但多为高学费专硕；燕京学堂则以全奖与国际化跨学科就读体验见长。",
+    "updatedAt": "2026-12"
+  },
+  {
+    "id": "#8462945",
+    "category": "公共政策",
+    "type": "预推免",
+    "year": "2026",
+    "title": "社科公管方向降保南大/浙大三年学硕与后续申博路径",
+    "summary": "社科公管背景若选择降保浙大或南大三年制学硕，学术训练扎实且成本可控；只要保持学术联系与科研产出，后续仍可冲刺港新或回京读博。",
+    "updatedAt": "2026-12"
+  }
+];
+
+    const CATEGORIES = ["全部", "经管金融", "计算机/工科", "人文社科", "跨保热门", "公共政策"];
+    const TYPES = ["全部", "夏令营面经", "预推免", "时间线", "政策解读", "避坑指南"];
+
+    const CAT_META = {
+      "经管金融": { color: "#D97706", bg: "#FFFBEB", text: "#92400E", border: "#FDE68A" },
+      "计算机/工科": { color: "#2563EB", bg: "#EFF6FF", text: "#1E40AF", border: "#BFDBFE" },
+      "人文社科": { color: "#9A1B1B", bg: "#FFF1F2", text: "#9F1239", border: "#FECDD3" },
+      "跨保热门": { color: "#7C3AED", bg: "#F5F3FF", text: "#5B21B6", border: "#DDD6FE" },
+      "公共政策": { color: "#0D9488", bg: "#F0FDFA", text: "#115E59", border: "#99F6E4" }
+    };
+
+    const TYPE_META = {
+      "夏令营面经": { color: "#10B981", bg: "#ECFDF5", text: "#047857", border: "#A7F3D0" },
+      "预推免": { color: "#0EA5E9", bg: "#F0F9FF", text: "#0369A1", border: "#BAE6FD" },
+      "时间线": { color: "#6366F1", bg: "#EEF2FF", text: "#4338CA", border: "#C7D2FE" },
+      "政策解读": { color: "#F97316", bg: "#FFF7ED", text: "#C2410C", border: "#FED7AA" },
+      "避坑指南": { color: "#DC2626", bg: "#FEF2F2", text: "#B91C1C", border: "#FECACA" }
+    };
+
+    const STORAGE_KEY = "pku_baoyan_public_bookmarks_v1";
+
+    function loadBookmarks() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return new Set();
+        const arr = JSON.parse(raw);
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch (e) {
+        return new Set();
+      }
+    }
+
+    function saveBookmarks(set) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set)));
+      } catch (e) {}
+    }
+
+    const state = {
+      query: "",
+      category: "全部",
+      type: "全部",
+      year: "全部",
+      onlyBookmarked: false,
+      sortBy: "id_desc",
+      viewMode: "cards",
+      bookmarks: loadBookmarks(),
+      activePostId: null
+    };
+
+    let toastTimer = null;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 2200);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (e) {
+        showToast("复制失败，请手动选中复制");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function hl(s, q) {
+      const safe = escapeHtml(s);
+      if (!q) return safe;
+      const esc = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      try {
+        return safe.replace(new RegExp(`(${esc})`, "gi"), '<mark class="hl">$1</mark>');
+      } catch (e) {
+        return safe;
+      }
+    }
+
+    function numId(idStr) {
+      const n = parseInt(String(idStr).replace("#", ""), 10);
+      return Number.isNaN(n) ? 0 : n;
+    }
+
+    function tagStyle(meta) {
+      return `background:${meta.bg};color:${meta.text};border-color:${meta.border};`;
+    }
+
+    function getFiltered(ignoreCat = false, ignoreType = false) {
+      const q = state.query.trim().toLowerCase();
+      const list = POSTS_DATA.filter((p) => {
+        if (!ignoreCat && state.category !== "全部" && p.category !== state.category) return false;
+        if (!ignoreType && state.type !== "全部" && p.type !== state.type) return false;
+        if (state.year !== "全部" && p.year !== state.year) return false;
+        if (state.onlyBookmarked && !state.bookmarks.has(p.id)) return false;
+        if (q) {
+          const hay = `${p.id} ${p.title} ${p.summary} ${p.category} ${p.type} ${p.year}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).slice();
+
+      if (state.sortBy === "id_desc") list.sort((a, b) => numId(b.id) - numId(a.id));
+      else if (state.sortBy === "id_asc") list.sort((a, b) => numId(a.id) - numId(b.id));
+      else if (state.sortBy === "category") {
+        list.sort((a, b) => {
+          const d = CATEGORIES.indexOf(a.category) - CATEGORIES.indexOf(b.category);
+          return d !== 0 ? d : numId(b.id) - numId(a.id);
+        });
+      }
+      return list;
+    }
+
+    function toggleBookmark(id) {
+      if (state.bookmarks.has(id)) {
+        state.bookmarks.delete(id);
+        showToast(`已取消收藏 ${id}`);
+      } else {
+        state.bookmarks.add(id);
+        showToast(`已收藏 ${id}`);
+      }
+      saveBookmarks(state.bookmarks);
+      renderAll();
+      if (state.activePostId === id) openDetailModal(id);
+    }
+
+    function renderKPIs(filtered) {
+      const matched = filtered.length;
+      const recent = filtered.filter((p) => p.year === "2026" || p.year === "2025").length;
+      const recentPct = matched ? Math.round((recent / matched) * 100) : 0;
+      const alerts = filtered.filter((p) => p.type === "避坑指南" || p.type === "政策解读").length;
+      const alertPct = matched ? Math.round((alerts / matched) * 100) : 0;
+
+      document.getElementById("kpi-matched").textContent = String(matched);
+      document.getElementById("kpi-total-sub").textContent = `/ 共 ${POSTS_DATA.length} 条`;
+      document.getElementById("kpi-2026").textContent = String(recent);
+      document.getElementById("kpi-2026-pct").textContent = `${recentPct}%`;
+      document.getElementById("kpi-alert").textContent = String(alerts);
+      document.getElementById("kpi-alert-pct").textContent = `${alertPct}%`;
+      document.getElementById("kpi-bookmarks").textContent = String(state.bookmarks.size);
+      document.getElementById("header-bookmark-count").textContent = String(state.bookmarks.size);
+
+      const bmBtn = document.getElementById("btn-bookmark-filter");
+      bmBtn.classList.toggle("btn-bm-active", state.onlyBookmarked);
+      document.getElementById("bookmark-filter-star").textContent = state.onlyBookmarked ? "★" : "☆";
+
+      const parts = [];
+      if (state.category !== "全部") parts.push(state.category);
+      if (state.type !== "全部") parts.push(state.type);
+      if (state.year !== "全部") parts.push(`${state.year}年`);
+      if (state.onlyBookmarked) parts.push("仅收藏");
+      if (state.query.trim()) parts.push(`含“${state.query.trim()}”`);
+      document.getElementById("kpi-filter-hint").textContent = parts.length ? `筛选：${parts.join(" · ")}` : "覆盖 5 大学科与 5 类信息";
+    }
+
+    function renderCharts() {
+      // Bar chart
+      const catList = CATEGORIES.slice(1);
+      const catBase = getFiltered(true, false);
+      const counts = catList.map((c) => catBase.filter((p) => p.category === c).length);
+      const maxVal = Math.max(1, ...counts);
+
+      document.getElementById("chart-cat-badge").textContent = state.category === "全部" ? "全部方向" : `已选：${state.category}`;
+      const barWrap = document.getElementById("category-bars");
+      barWrap.innerHTML = catList.map((c, idx) => {
+        const val = counts[idx];
+        const pct = Math.round((val / maxVal) * 100);
+        const dim = state.category !== "全部" && state.category !== c ? "0.3" : "1";
+        return `
+          <button type="button" data-bar-cat="${escapeHtml(c)}" class="bar-row">
+            <span class="bar-name">${escapeHtml(c)}</span>
+            <span class="bar-track">
+              <span class="bar-fill" style="display:block;width:${pct}%;background:${CAT_META[c].color};opacity:${dim};"></span>
+            </span>
+            <span class="bar-val">${val}</span>
+          </button>
+        `;
+      }).join("");
+
+      barWrap.querySelectorAll(".bar-row").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const c = btn.getAttribute("data-bar-cat");
+          state.category = state.category === c ? "全部" : c;
+          renderAll();
+        });
+      });
+
+      // Pure SVG Donut chart
+      const typeList = TYPES.slice(1);
+      const typeBase = getFiltered(false, true);
+      const tCounts = typeList.map((t) => typeBase.filter((p) => p.type === t).length);
+      const total = tCounts.reduce((a, b) => a + b, 0);
+
+      document.getElementById("chart-type-badge").textContent = state.type === "全部" ? "全部类型" : `已选：${state.type}`;
+      document.getElementById("donut-total").textContent = String(total);
+
+      const svg = document.getElementById("type-donut-svg");
+      const r = 64;
+      const cx = 90;
+      const cy = 90;
+      const circ = 2 * Math.PI * r;
+      let offset = 0;
+
+      if (total === 0) {
+        svg.innerHTML = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#E2E8F0" stroke-width="26"></circle>`;
+      } else {
+        svg.innerHTML = typeList.map((t, i) => {
+          const v = tCounts[i];
+          if (!v) return "";
+          const len = (v / total) * circ;
+          const dash = `${Math.max(0, len - 2)} ${circ}`;
+          const dashOffset = -offset;
+          offset += len;
+          const op = state.type !== "全部" && state.type !== t ? "0.32" : "1";
+          return `<circle data-seg-type="${escapeHtml(t)}" class="donut-seg" cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${TYPE_META[t].color}" stroke-width="26" stroke-dasharray="${dash}" stroke-dashoffset="${dashOffset}" transform="rotate(-90 ${cx} ${cy})" style="cursor:pointer;opacity:${op};transition:opacity 0.2s;"></circle>`;
+        }).join("");
+
+        svg.querySelectorAll(".donut-seg").forEach((seg) => {
+          seg.addEventListener("click", () => {
+            const t = seg.getAttribute("data-seg-type");
+            state.type = state.type === t ? "全部" : t;
+            renderAll();
+          });
+        });
+      }
+
+      const legend = document.getElementById("type-legend");
+      legend.innerHTML = typeList.map((t, i) => {
+        const active = state.type === t ? "active" : "";
+        return `
+          <button type="button" data-leg-type="${escapeHtml(t)}" class="legend-item ${active}">
+            <span class="legend-left">
+              <span class="legend-dot" style="background:${TYPE_META[t].color};"></span>
+              <span>${escapeHtml(t)}</span>
+            </span>
+            <span class="legend-val">${tCounts[i]}</span>
+          </button>
+        `;
+      }).join("");
+
+      legend.querySelectorAll(".legend-item").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const t = btn.getAttribute("data-leg-type");
+          state.type = state.type === t ? "全部" : t;
+          renderAll();
+        });
+      });
+    }
+
+    function renderPills() {
+      const catBase = getFiltered(true, false);
+      const catCounts = { "全部": catBase.length };
+      CATEGORIES.slice(1).forEach((c) => { catCounts[c] = catBase.filter((p) => p.category === c).length; });
+
+      const catWrap = document.getElementById("category-pills");
+      catWrap.innerHTML = CATEGORIES.map((c) => `
+        <button type="button" data-cat="${escapeHtml(c)}" class="pill ${state.category === c ? "active" : ""}">
+          ${escapeHtml(c)}<span>${catCounts[c]}</span>
+        </button>
+      `).join("");
+
+      const typeBase = getFiltered(false, true);
+      const typeCounts = { "全部": typeBase.length };
+      TYPES.slice(1).forEach((t) => { typeCounts[t] = typeBase.filter((p) => p.type === t).length; });
+
+      const typeWrap = document.getElementById("type-pills");
+      typeWrap.innerHTML = TYPES.map((t) => `
+        <button type="button" data-type="${escapeHtml(t)}" class="pill ${state.type === t ? "active" : ""}">
+          ${escapeHtml(t)}<span>${typeCounts[t]}</span>
+        </button>
+      `).join("");
+
+      catWrap.querySelectorAll(".pill").forEach((b) => {
+        b.addEventListener("click", () => { state.category = b.getAttribute("data-cat"); renderAll(); });
+      });
+      typeWrap.querySelectorAll(".pill").forEach((b) => {
+        b.addEventListener("click", () => { state.type = b.getAttribute("data-type"); renderAll(); });
+      });
+    }
+
+    function renderPosts(filtered) {
+      const wrap = document.getElementById("posts-container");
+      const q = state.query.trim();
+      document.getElementById("results-meta").textContent = `共展示 ${filtered.length} 条保研干货帖${state.onlyBookmarked ? "（仅看收藏）" : ""}`;
+
+      if (!filtered.length) {
+        wrap.innerHTML = `
+          <div class="empty-box">
+            <div style="font-size:28px;">🔍</div>
+            <div class="empty-title">当前筛选条件下暂无匹配的保研帖</div>
+            <div class="empty-desc">可以尝试更换关键词、放宽学科或年份筛选，或取消“仅看收藏”。</div>
+            <button id="empty-reset-btn" type="button" class="btn btn-primary">重置全部筛选条件</button>
+          </div>
+        `;
+        document.getElementById("empty-reset-btn").addEventListener("click", resetFilters);
+        return;
+      }
+
+      if (state.viewMode === "cards") {
+        wrap.innerHTML = `<div class="cards-grid">${filtered.map((p) => {
+          const cm = CAT_META[p.category];
+          const tm = TYPE_META[p.type];
+          const starred = state.bookmarks.has(p.id);
+          return `
+            <article class="post-card">
+              <div>
+                <div class="card-top">
+                  <div class="badge-row">
+                    <button type="button" data-copy-id="${escapeHtml(p.id)}" class="id-chip" title="点击复制洞号">${hl(p.id, q)}</button>
+                    <span class="tag" style="${tagStyle(cm)}">${escapeHtml(p.category)}</span>
+                    <span class="tag" style="${tagStyle(tm)}">${escapeHtml(p.type)}</span>
+                  </div>
+                  <button type="button" data-bm-id="${escapeHtml(p.id)}" class="star-btn ${starred ? "starred" : ""}" aria-label="收藏帖子">${starred ? "★" : "☆"}</button>
+                </div>
+                <h3 data-detail-id="${escapeHtml(p.id)}" class="card-title detail-trigger">${hl(p.title, q)}</h3>
+                <p class="card-summary">${hl(p.summary, q)}</p>
+              </div>
+              <div class="card-foot">
+                <span>${escapeHtml(p.year)} 年实录 · 更新 ${escapeHtml(p.updatedAt)}</span>
+                <button type="button" data-detail-id="${escapeHtml(p.id)}" class="detail-link detail-trigger">详情与溯源 →</button>
+              </div>
+            </article>
+          `;
+        }).join("")}</div>`;
+      } else {
+        wrap.innerHTML = `
+          <div class="table-card">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width:105px;">洞号</th>
+                    <th style="width:110px;">方向</th>
+                    <th style="width:96px;">类型</th>
+                    <th style="width:66px;">年份</th>
+                    <th>标题与核心干货</th>
+                    <th style="width:64px;text-align:right;">收藏</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${filtered.map((p) => {
+                    const cm = CAT_META[p.category];
+                    const tm = TYPE_META[p.type];
+                    const starred = state.bookmarks.has(p.id);
+                    return `
+                      <tr>
+                        <td><button type="button" data-copy-id="${escapeHtml(p.id)}" class="id-chip">${hl(p.id, q)}</button></td>
+                        <td><span class="tag" style="${tagStyle(cm)}">${escapeHtml(p.category)}</span></td>
+                        <td><span class="tag" style="${tagStyle(tm)}">${escapeHtml(p.type)}</span></td>
+                        <td style="font-size:12.5px;color:#64748B;">${escapeHtml(p.year)}</td>
+                        <td>
+                          <div data-detail-id="${escapeHtml(p.id)}" class="tbl-title detail-trigger">${hl(p.title, q)}</div>
+                          <div class="tbl-sum">${hl(p.summary, q)}</div>
+                        </td>
+                        <td style="text-align:right;">
+                          <button type="button" data-bm-id="${escapeHtml(p.id)}" class="star-btn ${starred ? "starred" : ""}" aria-label="收藏帖子">${starred ? "★" : "☆"}</button>
+                        </td>
+                      </tr>
+                    `;
+                  }).join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+
+      wrap.querySelectorAll(".id-chip").forEach((b) => {
+        b.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const id = b.getAttribute("data-copy-id");
+          copyText(id, `已复制洞号 ${id}，可粘贴回树洞检索原文`);
+        });
+      });
+      wrap.querySelectorAll(".star-btn").forEach((b) => {
+        b.addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleBookmark(b.getAttribute("data-bm-id"));
+        });
+      });
+      wrap.querySelectorAll(".detail-trigger").forEach((el) => {
+        el.addEventListener("click", () => openDetailModal(el.getAttribute("data-detail-id")));
+      });
+    }
+
+    function openDetailModal(id) {
+      const post = POSTS_DATA.find((p) => p.id === id);
+      if (!post) return;
+      state.activePostId = id;
+      const cm = CAT_META[post.category];
+      const tm = TYPE_META[post.type];
+      const starred = state.bookmarks.has(post.id);
+
+      document.getElementById("modal-badges").innerHTML = `
+        <span class="id-chip" style="cursor:default;">${escapeHtml(post.id)}</span>
+        <span class="tag" style="${tagStyle(cm)}">${escapeHtml(post.category)}</span>
+        <span class="tag" style="${tagStyle(tm)}">${escapeHtml(post.type)}</span>
+        <span class="status-tag">${escapeHtml(post.year)} 年</span>
+      `;
+      document.getElementById("modal-title").textContent = post.title;
+      document.getElementById("modal-summary").textContent = post.summary;
+      document.getElementById("modal-toggle-bookmark").textContent = starred ? "★ 已在收藏夹中（点击取消）" : "☆ 加入收藏夹";
+
+      const related = POSTS_DATA.filter((p) => p.category === post.category && p.id !== post.id).slice(0, 3);
+      const relWrap = document.getElementById("modal-related");
+      relWrap.innerHTML = related.map((r) => `
+        <button type="button" data-rel-id="${escapeHtml(r.id)}" class="rel-btn">
+          <span class="rel-id">${escapeHtml(r.id)}</span>
+          <span class="rel-title">${escapeHtml(r.title)}</span>
+        </button>
+      `).join("");
+      relWrap.querySelectorAll(".rel-btn").forEach((b) => {
+        b.addEventListener("click", () => openDetailModal(b.getAttribute("data-rel-id")));
+      });
+
+      document.getElementById("detail-modal").classList.remove("hidden");
+    }
+
+    function closeDetailModal() {
+      state.activePostId = null;
+      document.getElementById("detail-modal").classList.add("hidden");
+    }
+
+    function openExportModal() {
+      const filtered = getFiltered();
+      document.getElementById("export-modal-sub").textContent = `当前共 ${filtered.length} 条记录（可直接复制至 POSTS_DATA 或下载备份）`;
+      document.getElementById("export-preview").textContent = JSON.stringify(filtered, null, 2);
+      document.getElementById("export-modal").classList.remove("hidden");
+    }
+
+    function closeExportModal() {
+      document.getElementById("export-modal").classList.add("hidden");
+    }
+
+    function resetFilters() {
+      state.query = "";
+      state.category = "全部";
+      state.type = "全部";
+      state.year = "全部";
+      state.onlyBookmarked = false;
+      state.sortBy = "id_desc";
+      document.getElementById("search-input").value = "";
+      document.getElementById("btn-clear-search").classList.add("hidden");
+      document.getElementById("year-select").value = "全部";
+      document.getElementById("sort-select").value = "id_desc";
+      renderAll();
+      showToast("已重置全部筛选条件");
+    }
+
+    function renderAll() {
+      const filtered = getFiltered();
+      renderKPIs(filtered);
+      renderCharts();
+      renderPills();
+      renderPosts(filtered);
+      document.getElementById("view-cards").classList.toggle("active", state.viewMode === "cards");
+      document.getElementById("view-table").classList.toggle("active", state.viewMode === "table");
+    }
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.query = e.target.value;
+      document.getElementById("btn-clear-search").classList.toggle("hidden", !state.query);
+      renderAll();
+    });
+    document.getElementById("btn-clear-search").addEventListener("click", () => {
+      state.query = "";
+      const inp = document.getElementById("search-input");
+      inp.value = "";
+      inp.focus();
+      document.getElementById("btn-clear-search").classList.add("hidden");
+      renderAll();
+    });
+    document.getElementById("year-select").addEventListener("change", (e) => { state.year = e.target.value; renderAll(); });
+    document.getElementById("sort-select").addEventListener("change", (e) => { state.sortBy = e.target.value; renderAll(); });
+    document.getElementById("view-cards").addEventListener("click", () => { state.viewMode = "cards"; renderAll(); });
+    document.getElementById("view-table").addEventListener("click", () => { state.viewMode = "table"; renderAll(); });
+    document.getElementById("btn-reset-all").addEventListener("click", resetFilters);
+    document.getElementById("btn-bookmark-filter").addEventListener("click", () => { state.onlyBookmarked = !state.onlyBookmarked; renderAll(); });
+    document.getElementById("btn-export-json").addEventListener("click", openExportModal);
+    document.getElementById("export-close").addEventListener("click", closeExportModal);
+    document.getElementById("export-modal").addEventListener("click", (e) => { if (e.target.id === "export-modal") closeExportModal(); });
+    document.getElementById("export-copy-btn").addEventListener("click", () => {
+      copyText(document.getElementById("export-preview").textContent || "[]", "已复制当前筛选结果的 JSON 数据");
+    });
+    document.getElementById("export-download-btn").addEventListener("click", () => {
+      const text = document.getElementById("export-preview").textContent || "[]";
+      const blob = new Blob([text], { type: "application/json;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "pku_baoyan_posts_2023_2026.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已开始下载 pku_baoyan_posts_2023_2026.json");
+    });
+    document.getElementById("modal-close").addEventListener("click", closeDetailModal);
+    document.getElementById("detail-modal").addEventListener("click", (e) => { if (e.target.id === "detail-modal") closeDetailModal(); });
+    document.getElementById("modal-copy-id").addEventListener("click", () => {
+      if (state.activePostId) copyText(state.activePostId, `已复制洞号 ${state.activePostId}`);
+    });
+    document.getElementById("modal-copy-json").addEventListener("click", () => {
+      const p = POSTS_DATA.find((x) => x.id === state.activePostId);
+      if (p) copyText(JSON.stringify(p, null, 2), `已复制 ${p.id} 的 JSON 数据`);
+    });
+    document.getElementById("modal-toggle-bookmark").addEventListener("click", () => {
+      if (state.activePostId) toggleBookmark(state.activePostId);
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
+        e.preventDefault();
+        document.getElementById("search-input").focus();
+      } else if (e.key === "Escape") {
+        closeDetailModal();
+        closeExportModal();
+      }
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
